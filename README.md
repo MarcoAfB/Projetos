@@ -10,6 +10,32 @@ pipelines, multimodal physiological-data analysis, and computer vision.
 
 ## Featured Projects
 
+### [Futsal Match Analysis from Video — Undergraduate Thesis](https://github.com/MarcoAfB/futsal-vision-pipeline)
+
+**Python · YOLO26 · BoT-SORT · Homography · SigLIP · pytest**
+
+
+
+https://github.com/user-attachments/assets/4dfed12b-5cea-4bde-be10-2976387b3e83
+
+
+
+Pipeline that turns ordinary futsal video, filmed by a single camera, into match
+statistics: ball possession, the areas each team occupies, and how far players
+move. The goal is a cheaper alternative to the expensive sensors used by
+professional teams.
+
+Separate models find the ball, the players, and the court reference points. The
+players are then followed through the video, placed on a map of the court, and
+sorted into teams by the look of their shirts. Everything drawn on the video is
+automatic, and this match is not among the 14 annotated matches used to train,
+validate, and test the system.
+
+**Work in progress.** So far, the focus has been on choosing the model size,
+dividing the tasks, and finding better ways to solve each one, such as sorting
+players into teams in a later step instead of asking one detector to do it all.
+Model optimization is still to come, so the video shows some mistakes.
+
 ### [ReSeq ROS2 — Open-Source Contribution](https://github.com/Team-Isaac-Polito/reseq_ros2/pull/120)
 
 **Python · ROS2 · OpenCV · Git/GitHub**
